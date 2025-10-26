@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Recommendations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Book Recommendations</h1>
+        <div class="search-box">
+        <input type="text" id="facultyInput" placeholder="Enter your faculty...">
+        <button onclick="getBooks()">Get Books</button>
+        </div>
+
+        <div class="faculties">
+        <div class="card"> Engineering</div>
+        <div class="card"> Medicine</div>
+        <div class="card"> Business</div>
+        <div class="card"> Law</div>
+        <div class="card"> Computer Science</div>
+        <div class="card"> Education</div>
+        <div class="card"> Agriculture</div>
+        <div class="card"> Economics</div>
+        <div class="card"> Architecture</div>
+        <div class="card"> Political Science</div>
+        </div>
+
+        <div id="result"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

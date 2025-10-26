@@ -1,0 +1,510 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --main-color: #00a550;
+}
+
+/* reset  */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+section {
+    margin: 150px 0px;
+}
+
+body {
+    width: 95%;
+    max-width: 1500px;
+    margin: 0 auto;
+    font-family: "Inter", sans-serif;
+}
+
+
+/* presets  */
+.center {
+    text-align: center;
+    padding: 50px 0px;
+}
+
+.paragraph {
+    font-size: 18px;
+    color: gray;
+    line-height: 35px;
+}
+
+.sub-heading {
+    font-size: 30px;
+}
+
+.sub-heading2 {
+    font-size: 20px;
+}
+
+/* header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0px;
+}
+
+header img {
+    width: 200px;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2.3rem;
+    font-weight: 500;
+}
+
+header nav ul li {
+    cursor: pointer;
+}
+
+header nav ul li .fa-chevron-down {
+    font-size: 13px;
+}
+
+header .header-icons i {
+    font-size: 24px;
+}
+
+/* hero */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    gap: 20px;
+}
+
+.hero .hero-content h1 {
+    color: var(--main-color);
+    font-size: 3.5rem;
+    text-transform: uppercase;
+}
+
+.hero .hero-content p {
+    font-weight: 400;
+}
+
+.hero .hero-content button {
+    width: 220px;
+    background-color: var(--main-color);
+    color: #fff;
+    padding: 17px 40px;
+    font-family: 'inter', sans-serif;
+    font-size: 18px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.hero .hero-image img {
+    width: 600px;
+}
+
+
+
+/* cta-1 */
+.cta-1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.cta-1-content {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    gap: 20px;
+    width: 37%;
+}
+
+.cta-1 .cta-1-content button {
+    width: 220px;
+    background-color: var(--main-color);
+    color: #fff;
+    padding: 17px 40px;
+    font-family: 'inter', sans-serif;
+    font-size: 18px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.cta-1 .cta-1-image img {
+    width: 500px;
+}
+
+
+
+/* best-services */
+.best-services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.best-services img {
+    width: 100px;
+}
+
+.best-services {
+    display: flex;
+    gap: 20px;
+}
+
+.best-services .best-services-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 20px;
+    border-radius: 6px;
+    width: 380px;
+    height: 160px;
+    background-color: #fff;
+    border: 1px solid rgba(128, 128, 128, 0.205);
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.09);
+}
+
+.best-services .best-services-card div:nth-child(2) {
+    width: 250px;
+}
+
+/* customers-favourite  */
+
+.customers-favourite {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.favourite-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 40px;
+    border-radius: 6px;
+    width: 340px;
+    height: 130px;
+    background-color: #fff;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.09);
+}
+
+.favourite-item i {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    background-color: rgba(8, 169, 230, .1);
+    color: var(--main-color);
+}
+
+.favourite-item h3 {
+    font-size: 22px;
+    font-weight: 500;
+}
+
+
+/* business business  */
+.card-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 30px;
+    border-radius: 10px;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 320px;
+}
+
+.card-icon {
+    font-size: 46px;
+    margin-bottom: 20px;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin-top: 0;
+    font-size: 24px;
+}
+
+.card p {
+    font-size: 20px;
+    line-height: 1.5;
+    font-weight: 300;
+}
+
+.green {
+    background-color: #00b36b;
+}
+
+.blue {
+    background-color: #0087dc;
+}
+
+.dark {
+    background-color: #1d1d1d;
+}
+
+
+/* pricing  */
+.pricing {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.pricing-card {
+    position: relative;
+    width: 410px;
+    height: 550px;
+    margin: 30px;
+    background: #fff;
+    box-shadow: 0px 0px 20px gainsboro;
+    border-radius: 10px;
+}
+
+.pricing-card .header {
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+    text-align: center;
+}
+
+.pricing-card h1 {
+    font-size: 35px;
+}
+
+.pricing-card h1 span {
+    font-size: 16px;
+    color: rgb(150, 150, 150);
+}
+
+.pricing-card .header button {
+    background-color: var(--main-color);
+    padding: 7px 50px;
+    margin: 0px 30px;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: white;
+    font-weight: 700;
+    font-family: Poppins, sans-serif;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 50px;
+}
+
+.pricing-card .header {
+    text-align: center;
+}
+
+.pricing-card .line {
+    height: 5px;
+    width: 100%;
+    margin: 40px 0px;
+    background-color: var(--main-color);
+}
+
+.pricing-card ul {
+    padding: 0px 40px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.pricing-card ul li i {
+    color: var(--main-color);
+    font-size: 18px;
+}
+
+.pricing-card ul li {
+    display: flex;
+    gap: 20px;
+}
+
+.pricing-card .header .best-deal {
+    background-color: var(--main-color);
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 30px;
+    color: #fff;
+    font-size: 20px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+}
+
+.pricing-card .best-deal-h1 {
+    margin-top: 30px;
+}
+
+
+/* Responsivesness */
+@media (max-width: 1200px) {
+
+    /* nav  */
+    header nav ul {
+        gap: 1.9rem;
+    }
+
+
+    header nav ul li {
+        font-size: 13px;
+    }
+
+    header nav ul li .fa-chevron-down {
+        font-size: 12px;
+    }
+
+
+    .hero-content {
+        gap: 20px;
+        flex-basis: 50%;
+    }
+
+    .hero .hero-content h1 {
+        font-size: 2.7rem;
+    }
+
+    .hero .hero-content button {
+        width: 210px;
+        font-size: 16px;
+    }
+
+    .hero .hero-image img {
+        width: 500px;
+    }
+}
+
+@media (max-width: 1000px) {
+
+    /* nav  */
+    header nav ul {
+        display: none;
+    }
+
+    .hero .hero-image img {
+        width: 400px;
+    }
+
+    /* cta-1 */
+    .cta-1 .cta-1-content button {
+        width: 210px;
+        font-size: 14px;
+    }
+
+    .cta-1 .cta-1-image img {
+        width: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero .hero-content h1 {
+        font-size: 1.7rem;
+    }
+
+    .hero .hero-content button {
+        width: 190px;
+        font-size: 14px;
+    }
+
+    .hero .hero-content p {
+        font-weight: 300;
+    }
+
+    .hero .hero-image img {
+        width: 350px;
+    }
+
+
+    /* cta-1 */
+    .cta-1 .cta-1-image img {
+        width: 350px;
+    }
+
+}
+
+@media (max-width: 480px) {
+    .hero {
+        flex-wrap: wrap;
+        gap: 50px;
+        justify-content: center;
+    }
+
+    .hero .hero-content {
+        padding: 30px;
+        flex: 0%;
+    }
+
+    .hero .hero-content h1 {
+        font-size: 1.2rem;
+    }
+
+    .hero .hero-content br {
+        display: none;
+    }
+
+    .hero .hero-content p {
+        font-weight: 400;
+        font-size: 13px;
+        line-height: 28px;
+    }
+
+    .hero .hero-image img {
+        width: 350px;
+    }
+
+    .cta-1 {
+        flex-wrap: wrap;
+    }
+
+    .cta-1-content {
+         width: 100%;
+         padding: 30px;
+    }
+
+    .cta-1 .cta-1-content button {
+        width: 210px;
+        font-size: 14px;
+    }
+
+}

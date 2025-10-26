@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --main-color: #00a550;
+}
+
+/* reset  */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+section {
+    margin: 100px 0px;
+}
+
+body {
+    width: 1500px;
+    margin: 0 auto;
+    font-family: "Inter", sans-serif;
+}
+
+
+/* presets  */
+.paragraph {
+    font-size: 18px;
+    color: gray;
+    line-height: 35px;
+}
+
+.sub-heading {
+    font-size: 30px;
+}
+
+
+/* header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0px;
+}
+
+header img {
+    width: 200px;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2.3rem;
+    font-weight: 500;
+}
+
+header nav ul li {
+    cursor: pointer;
+}
+
+header nav ul li .fa-chevron-down {
+    font-size: 13px;
+}
+
+header .header-icons i {
+    font-size: 24px;
+}
+
+/* hero */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    gap: 20px;
+}
+
+.hero .hero-content h1 {
+    color: var(--main-color);
+    font-size: 3.5rem;
+    text-transform: uppercase;
+}
+
+.hero .hero-content p {
+    font-weight: 400;
+}
+
+.hero .hero-content button {
+    width: 220px;
+    background-color: var(--main-color);
+    color: #fff;
+    padding: 17px 40px;
+    font-family: 'inter', sans-serif;
+    font-size: 18px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.hero .hero-image img {
+    width: 600px;
+}
+
+
+
+/* cta-1 */
+.cta-1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.cta-1-content {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    gap: 20px;
+    width: 37%;
+}
+
+.cta-1 .cta-1-content button {
+    width: 220px;
+    background-color: var(--main-color);
+    color: #fff;
+    padding: 17px 40px;
+    font-family: 'inter', sans-serif;
+    font-size: 18px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.cta-1 .cta-1-image img {
+    width: 500px;
+}
+
+/* favourite section  */
+
+.favourite-text {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
